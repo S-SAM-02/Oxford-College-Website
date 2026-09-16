@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="./images/college-logo.jpg"/>
+<title>TOCSACAM Website</title>
+<meta name="description" content="The Oxford College of Science, Arts, Commerce and Management – Premier institution in HSR Layout, Bengaluru since 1994."/>
+<link rel="icon" href="./images/favicon.svg" type="image/svg+xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css"/>
+
+</head>
+<body>
+<div id="mob-overlay" class="mobile-overlay"></div>
+<nav id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+  <div class="mob-header">
+    <div class="logo">
+      <img src="./images/college-logo.jpg" alt="Oxford College"/>
+      <div><div class="logo-text-main">The Oxford College</div><div class="logo-text-sub">HSR LAYOUT, BENGALURU</div></div>
+    </div>
+    <button type="button" id="close-menu" style="padding:6px;border-radius:8px;border:1px solid #e5e7eb;color:#6b7280;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mob-nav">
+    <a href="#home">Home <span style="color:#d1d5db">›</span></a>
+    <a href="#about">About <span style="color:#d1d5db">›</span></a>
+    <a href="#courses">Courses <span style="color:#d1d5db">›</span></a>
+    <a href="#facilities">Facilities <span style="color:#d1d5db">›</span></a>
+    <a href="#placement">Placement <span style="color:#d1d5db">›</span></a>
+    <a href="#alumni">Alumni <span style="color:#d1d5db">›</span></a>
+    <a href="#news">News <span style="color:#d1d5db">›</span></a>
+    <a href="#contact">Contact <span style="color:#d1d5db">›</span></a>
+  </div>
+  <div class="mob-footer">
+    <a href="./admission.html" class="btn-apply" style="display:block;text-align:center;padding:14px;">Apply for Admission</a>
+    <p style="text-align:center;font-size:11px;color:#9ca3af;margin-top:10px;">346, 12th Cross Rd, HSR Layout</p>
+  </div>
+</nav>
+
+<header id="header">
+  <div class="container header-inner">
+    <a href="./index.html" class="logo">
+      <img src="./images/college-logo.jpg" alt="Oxford College Logo"/>
+      <div><div class="logo-text-main">The Oxford College</div><div class="logo-text-sub">OF SCIENCE, ARTS, COMMERCE &amp; MANAGEMENT</div></div>
+    </a>
+    <nav class="desktop">
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#placement">Placement</a>
+      <a href="#alumni">Alumni</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+      <a href="./admission.html" class="btn-apply">Apply Now</a>
+    </nav>
+    <button type="button" id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+<!-- ── HERO ── -->
+<section id="home">
+  <img class="hero-bg" src="./images/hero-marble.jpg" alt="" aria-hidden="true"/>
+  <div class="hero-overlay"></div>
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      Premier Institution · HSR Layout, Bengaluru · Est. 1994
+    </div>
+    <div class="hero-card">
+      <h1 class="hero-title">The Oxford College of Science, Arts, Commerce and Management</h1>
+      <p class="hero-sub">A Legacy of Academic Excellence Since 1994</p>
+      <p class="hero-desc">Affiliated to Bangalore University, NAAC accredited, and recognised for outstanding academic results. We equip students with knowledge, skills, and values to thrive in a dynamic world.</p>
+    </div>
+    <div class="hero-ctas">
+      <a href="./admission.html" class="btn-primary">Apply Now →</a>
+      <a href="#courses" class="btn-outline">Explore Courses ↓</a>
+    </div>
+  </div>
+  <div class="scroll-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+</section>
+
+<!-- ── STATS ── -->
+<section id="stats"><div class="container-sm">
+  <div class="stats-grid">
+    <div class="stat-card fade-up delay-1" style="background:linear-gradient(160deg,#fff 60%,rgba(124,58,237,0.07))">
+      <div class="stat-bar" style="background:#7c3aed"></div>
+      <div class="stat-value" style="color:#7c3aed">25+</div>
+      <div class="stat-label">Years of Excellence</div>
+    </div>
+    <div class="stat-card fade-up delay-2" style="background:linear-gradient(160deg,#fff 60%,rgba(37,99,235,0.07))">
+      <div class="stat-bar" style="background:#2563eb"></div>
+      <div class="stat-value" style="color:#2563eb">10,000+</div>
+      <div class="stat-label">Global Alumni</div>
+    </div>
+    <div class="stat-card fade-up delay-3" style="background:linear-gradient(160deg,#fff 60%,rgba(22,163,74,0.07))">
+      <div class="stat-bar" style="background:#16a34a"></div>
+      <div class="stat-value" style="color:#16a34a">4</div>
+      <div class="stat-label">UG Programs</div>
+    </div>
+    <div class="stat-card fade-up delay-4" style="background:linear-gradient(160deg,#fff 60%,rgba(220,38,38,0.07))">
+      <div class="stat-bar" style="background:#dc2626"></div>
+      <div class="stat-value" style="color:#dc2626">NBA</div>
+      <div class="stat-label">Accredited</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── ABOUT ── -->
+<section id="about"><div class="container">
+  <div class="about-grid">
+    <div class="about-text fade-left">
+      <span class="section-label">About The College</span>
+      <h2 class="serif">Three Decades of <span class="gradient-green">Academic Brilliance</span></h2>
+      <p>The Oxford College of Science, Arts, Commerce and Management (TOSCMAC) has been a cornerstone of higher education in Bengaluru since 1994. Affiliated to Bangalore University and NAAC accredited, we offer a vibrant learning environment that nurtures intellectual growth and personal development.</p>
+      <p>Our institution stands out for its commitment to holistic education — combining rigorous academics with co-curricular excellence. With a modern campus in HSR Layout, we have produced thousands of successful graduates across industries worldwide.</p>
+      <div class="mv-grid">
+        <div class="mv-mission">
+          <div class="mv-label">Our Mission</div>
+          <p>To provide quality education and develop responsible, skilled, and ethical citizens ready for a global workforce.</p>
+        </div>
+        <div class="mv-vision">
+          <div class="mv-label">Our Vision</div>
+          <p>To be a nationally recognized center of excellence in higher education, known for innovation and social impact.</p>
+        </div>
+      </div>
+    </div>
+    <div class="fade-right">
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#1d4ed8,#2563eb,#3b82f6);box-shadow:0 6px 16px rgba(37,99,235,0.35)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="text"><h4>Integrity</h4><p>Honesty and ethics in everything we do</p></div>
+        </div>
+        <div class="value-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#b45309,#d97706,#f59e0b);box-shadow:0 6px 16px rgba(217,119,6,0.35)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+          </div>
+          <div class="text"><h4>Innovation</h4><p>Creative thinking and modern approaches</p></div>
+        </div>
+        <div class="value-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#15803d,#16a34a,#22c55e);box-shadow:0 6px 16px rgba(22,163,74,0.35)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="text"><h4>Excellence</h4><p>Highest standards in academics and beyond</p></div>
+        </div>
+        <div class="value-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#6d28d9,#7c3aed,#8b5cf6);box-shadow:0 6px 16px rgba(124,58,237,0.35)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 3h14l-4 8 4 8H5l4-8-4-8z"/></svg>
+          </div>
+          <div class="text"><h4>Leadership</h4><p>Developing confident leaders for tomorrow</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── COURSES ── -->
+<section id="courses" style="padding:80px 0;background:#fafaf9"><div class="container">
+  <div class="section-hd fade-up">
+    <span class="section-label">Academic Programs</span>
+    <h2 class="serif">Choose Your <span class="gradient-green">Path to Success</span></h2>
+    <p>Four undergraduate programs designed to shape industry-ready professionals and responsible citizens.</p>
+  </div>
+  <div class="courses-grid">
+    <div class="course-card fade-up delay-1">
+      <div class="top-bar" style="background:#2563eb"></div>
+      <div class="body">
+        <span class="course-badge" style="background:#eff6ff;color:#2563eb">BBA</span>
+        <div class="icon-box" style="background:linear-gradient(135deg,#1d4ed8,#2563eb);box-shadow:0 6px 16px rgba(37,99,235,0.3);width:40px;height:40px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" width="18" height="18"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+        </div>
+        <h3>Bachelor of Business Administration</h3>
+        <p class="duration">⏱ 3 Years</p>
+        <p class="desc">Management principles, marketing, finance, and entrepreneurship to develop future business leaders.</p>
+        <div class="careers"><span class="career-tag">Management Trainee</span><span class="career-tag">Business Analyst</span><span class="career-tag">Marketing Manager</span><span class="career-tag">Entrepreneur</span></div>
+      </div>
+    </div>
+    <div class="course-card fade-up delay-2">
+      <div class="top-bar" style="background:#16a34a"></div>
+      <div class="body">
+        <span class="course-badge" style="background:#f0fdf4;color:#16a34a">BCom</span>
+        <div class="icon-box" style="background:linear-gradient(135deg,#15803d,#16a34a);box-shadow:0 6px 16px rgba(22,163,74,0.3);width:40px;height:40px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" width="18" height="18"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="12" y2="14"/></svg>
+        </div>
+        <h3>Bachelor of Commerce</h3>
+        <p class="duration">⏱ 3 Years</p>
+        <p class="desc">Accounting, taxation, banking, and finance. Prepares for CA, CS, MBA, and corporate careers.</p>
+        <div class="careers"><span class="career-tag">Chartered Accountant</span><span class="career-tag">Financial Analyst</span><span class="career-tag">Banker</span><span class="career-tag">Tax Consultant</span></div>
+      </div>
+    </div>
+    <div class="course-card fade-up delay-3">
+      <div class="top-bar" style="background:#7c3aed"></div>
+      <div class="body">
+        <span class="course-badge" style="background:#f5f3ff;color:#7c3aed">BCA</span>
+        <div class="icon-box" style="background:linear-gradient(135deg,#6d28d9,#7c3aed);box-shadow:0 6px 16px rgba(124,58,237,0.3);width:40px;height:40px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" width="18" height="18"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Bachelor of Computer Applications</h3>
+        <p class="duration">⏱ 3 Years</p>
+        <p class="desc">Programming, web development, database management, and software engineering with lab training.</p>
+        <div class="careers"><span class="career-tag">Software Developer</span><span class="career-tag">Web Developer</span><span class="career-tag">Database Admin</span><span class="career-tag">IT Consultant</span></div>
+      </div>
+    </div>
+    <div class="course-card fade-up delay-4">
+      <div class="top-bar" style="background:#ea580c"></div>
+      <div class="body">
+        <span class="course-badge" style="background:#fff7ed;color:#ea580c">BSc</span>
+        <div class="icon-box" style="background:linear-gradient(135deg,#c2410c,#ea580c);box-shadow:0 6px 16px rgba(234,88,12,0.3);width:40px;height:40px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" width="18" height="18"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+        </div>
+        <h3>Bachelor of Science</h3>
+        <p class="duration">⏱ 3 Years</p>
+        <p class="desc">Physics, Chemistry, Mathematics, and Biology. Gateway to research, medicine, and technology.</p>
+        <div class="careers"><span class="career-tag">Research Scientist</span><span class="career-tag">Lab Analyst</span><span class="career-tag">Data Scientist</span><span class="career-tag">Medical Field</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── FACILITIES ── -->
+<section id="facilities"><div class="container">
+  <div class="section-hd fade-up">
+    <span class="section-label">World-Class Infrastructure</span>
+    <h2 class="serif">Facilities That <span class="gradient-green">Inspire Growth</span></h2>
+    <p>Everything students need to learn, grow, and thrive on campus.</p>
+  </div>
+  <div class="facilities-grid">
+    <div class="facility-card fade-up delay-1">
+      <div class="icon-box" style="background:linear-gradient(135deg,#1d4ed8,#2563eb,#60a5fa);box-shadow:0 6px 16px rgba(37,99,235,0.38)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3>Smart Classrooms</h3>
+      <p>Digital boards, projectors, and high-speed internet for dynamic learning experiences.</p>
+    </div>
+    <div class="facility-card fade-up delay-2">
+      <div class="icon-box" style="background:linear-gradient(135deg,#6d28d9,#7c3aed,#a78bfa);box-shadow:0 6px 16px rgba(124,58,237,0.38)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+      </div>
+      <h3>Computer Labs</h3>
+      <p>Latest hardware and software for programming, design, and data analytics.</p>
+    </div>
+    <div class="facility-card fade-up delay-3">
+      <div class="icon-box" style="background:linear-gradient(135deg,#15803d,#16a34a,#4ade80);box-shadow:0 6px 16px rgba(22,163,74,0.38)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+      </div>
+      <h3>Digital Library</h3>
+      <p>10,000+ books, e-journals, and research databases across all disciplines.</p>
+    </div>
+    <div class="facility-card fade-up delay-1">
+      <div class="icon-box" style="background:linear-gradient(135deg,#c2410c,#ea580c,#fb923c);box-shadow:0 6px 16px rgba(234,88,12,0.38)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+      </div>
+      <h3>Sports &amp; Recreation</h3>
+      <p>Multi-sport facilities, gym, and open fields promoting physical wellness.</p>
+    </div>
+    <div class="facility-card fade-up delay-2">
+      <div class="icon-box" style="background:linear-gradient(135deg,#b45309,#d97706,#fbbf24);box-shadow:0 6px 16px rgba(217,119,6,0.38)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </div>
+      <h3>Cafeteria</h3>
+      <p>Spacious, hygienic cafeteria offering nutritious and affordable meals.</p>
+    </div>
+    <div class="facility-card fade-up delay-3">
+      <div class="icon-box" style="background:linear-gradient(135deg,#be123c,#dc2626,#f87171);box-shadow:0 6px 16px rgba(220,38,38,0.38)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4M8 23h8"/></svg>
+      </div>
+      <h3>Auditorium</h3>
+      <p>500-seat auditorium for events, seminars, and graduation ceremonies.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── PLACEMENT ── -->
+<section id="placement" style="padding:80px 0;background:#fafaf9"><div class="container">
+  <div class="section-hd fade-up">
+    <span class="section-label">Career &amp; Placement</span>
+    <h2 class="serif">Your Career Starts <span class="gradient-green">Here</span></h2>
+    <p>Dedicated placement cell with industry connections and career development support.</p>
+  </div>
+  <div class="placement-grid">
+    <div class="fade-left">
+      <div class="p-stats">
+        <div class="p-stat fade-up delay-1" style="background:#f0fdf4">
+          <div class="p-val" style="color:#16a34a">90%</div>
+          <div class="p-lbl">Placement Rate</div>
+        </div>
+        <div class="p-stat fade-up delay-2" style="background:#eff6ff">
+          <div class="p-val" style="color:#2563eb">₹6 LPA</div>
+          <div class="p-lbl">Avg. Package</div>
+        </div>
+        <div class="p-stat fade-up delay-3" style="background:#f5f3ff">
+          <div class="p-val" style="color:#7c3aed">150+</div>
+          <div class="p-lbl">Partner Companies</div>
+        </div>
+        <div class="p-stat fade-up delay-4" style="background:#fef2f2">
+          <div class="p-val" style="color:#dc2626">500+</div>
+          <div class="p-lbl">Placed Yearly</div>
+        </div>
+      </div>
+      <div class="p-services">
+        <div class="p-service"><span class="num">01</span><div><h4>Aptitude &amp; Soft Skills Training</h4><p>Regular workshops on verbal, quantitative, and logical reasoning.</p></div></div>
+        <div class="p-service"><span class="num">02</span><div><h4>Mock Interviews &amp; GDs</h4><p>Simulated rounds with industry experts for real-world readiness.</p></div></div>
+        <div class="p-service"><span class="num">03</span><div><h4>Internship Support</h4><p>Tie-ups with companies for hands-on experience before final placement.</p></div></div>
+        <div class="p-service"><span class="num">04</span><div><h4>Career Guidance</h4><p>One-on-one mentoring with alumni and professional counselors.</p></div></div>
+      </div>
+    </div>
+    <div class="fade-right">
+      <h3 class="serif" style="font-weight:700;font-size:22px;margin-bottom:18px;">Top Recruiters</h3>
+      <div class="logos-grid">
+        <div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/infosys.svg" alt="Infosys" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">Infosys</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/tcs.svg" alt="TCS" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">TCS</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/wipro.svg" alt="Wipro" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">Wipro</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/accenture.svg" alt="Accenture" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">Accenture</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/cognizant.svg" alt="Cognizant" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">Cognizant</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/ibm.svg" alt="IBM" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">IBM</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/deloitte.svg" alt="Deloitte" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">Deloitte</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/hdfc.svg" alt="HDFC Bank" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">HDFC Bank</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/icici.svg" alt="ICICI Bank" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">ICICI Bank</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/flipkart.svg" alt="Flipkart" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">Flipkart</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/amazon.svg" alt="Amazon" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">Amazon</span>
+</div><div class="logo-card">
+  <div class="logo-box">
+    <img src="./images/logos/hcl.svg" alt="HCL" onerror="this.parentElement.style.background='#f3f4f6';this.style.display='none';this.parentElement.innerHTML='<span style=\"font-weight:900;font-size:11px;color:#374151\">
+  </div>
+  <span class="logo-name">HCL</span>
+</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── ALUMNI ── -->
+<section id="alumni" style="padding:80px 0;background:#fff"><div class="container">
+  <div class="section-hd fade-up">
+    <span class="section-label">Our Alumni</span>
+    <h2 class="serif">Voices of Our <span class="gradient-green">Achievers</span></h2>
+    <p>Hear from our graduates who are making an impact across industries worldwide.</p>
+  </div>
+  <div class="alumni-grid">
+    <div class="alumni-card fade-up delay-1">
+      <div class="alumni-avatar" style="background:linear-gradient(135deg,#1d4ed8,#2563eb)">R</div>
+      <p class="alumni-quote">"Oxford College gave me the foundation to build my career in finance. The faculty's guidance and practical exposure were invaluable."</p>
+      <div class="alumni-name">Rahul Sharma</div>
+      <div class="alumni-role">Financial Analyst, HDFC Bank</div>
+      <div class="alumni-year" style="color:#2563eb">BCom · Batch 2019</div>
+    </div>
+    <div class="alumni-card fade-up delay-2">
+      <div class="alumni-avatar" style="background:linear-gradient(135deg,#15803d,#16a34a)">P</div>
+      <p class="alumni-quote">"My BCA degree from Oxford set me apart. I landed my dream job at TCS within 3 months of graduation, thanks to the placement support."</p>
+      <div class="alumni-name">Priya Reddy</div>
+      <div class="alumni-role">Software Engineer, TCS</div>
+      <div class="alumni-year" style="color:#16a34a">BCA · Batch 2020</div>
+    </div>
+    <div class="alumni-card fade-up delay-3">
+      <div class="alumni-avatar" style="background:linear-gradient(135deg,#6d28d9,#7c3aed)">A</div>
+      <p class="alumni-quote">"The BBA program equipped me with real-world business skills. I started my own startup two years after graduating, and Oxford was the catalyst."</p>
+      <div class="alumni-name">Aditya Nair</div>
+      <div class="alumni-role">Co-Founder &amp; CEO, StartupHub</div>
+      <div class="alumni-year" style="color:#7c3aed">BBA · Batch 2018</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── NEWS ── -->
+<section id="news" style="padding:80px 0;background:#fafaf9"><div class="container">
+  <div class="section-hd fade-up">
+    <span class="section-label">Latest Updates</span>
+    <h2 class="serif">News &amp; <span class="gradient-green">Events</span></h2>
+    <p>Stay updated with the latest happenings at The Oxford College.</p>
+  </div>
+  <div class="news-grid">
+    <div class="news-card fade-up delay-1">
+      <div class="news-img" style="background:linear-gradient(135deg,#f0fdf4,#dcfce7)">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="1.5"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+      </div>
+      <div class="news-body">
+        <span class="news-tag" style="background:#f0fdf4;color:#16a34a">Placement</span>
+        <h3>Record Placement Rate Achieved — 92% Students Placed</h3>
+        <p>This academic year, The Oxford College achieved its highest-ever placement rate with top companies visiting the campus for recruitment.</p>
+        <p class="news-date">📅 May 2024</p>
+      </div>
+    </div>
+    <div class="news-card fade-up delay-2">
+      <div class="news-img" style="background:linear-gradient(135deg,#eff6ff,#dbeafe)">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </div>
+      <div class="news-body">
+        <span class="news-tag" style="background:#eff6ff;color:#2563eb">Events</span>
+        <h3>Annual Cultural Fest 'Sangam 2024' — A Grand Celebration</h3>
+        <p>Students showcased their talents through music, dance, drama, and art at our annual fest, drawing participation from 10+ colleges.</p>
+        <p class="news-date">📅 March 2024</p>
+      </div>
+    </div>
+    <div class="news-card fade-up delay-3">
+      <div class="news-img" style="background:linear-gradient(135deg,#fef2f2,#fecaca)">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      </div>
+      <div class="news-body">
+        <span class="news-tag" style="background:#fef2f2;color:#dc2626">Admissions</span>
+        <h3>Admissions Open for 2024–25: Apply Before Seats Fill Up</h3>
+        <p>Applications are now open for BBA, BCom, BCA, and BSc programs. Limited seats available. Early applicants get priority counselling.</p>
+        <p class="news-date">📅 June 2024</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── GALLERY ── -->
+<section id="gallery" style="padding:80px 0;background:#fff"><div class="container">
+  <div class="section-hd fade-up">
+    <span class="section-label">Campus Life</span>
+    <h2 class="serif">Our <span class="gradient-green">Gallery</span></h2>
+    <p>A glimpse into the vibrant life at The Oxford College campus.</p>
+  </div>
+  <div id="gallery-slider" class="gallery-slider">
+    <div id="gallery-slides"></div>
+  </div>
+  <div class="gallery-nav">
+    <button id="gallery-prev" class="gallery-btn" title="Previous">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div id="gallery-dots" class="gallery-dots"></div>
+    <button id="gallery-next" class="gallery-btn" title="Next">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+</div></section>
+
+<!-- ── BROCHURES ── -->
+<section id="brochures"><div class="container-sm">
+  <div class="brochure-box fade-up">
+    <img src="./images/college-logo.jpg" alt="Oxford" style="width:56px;height:56px;border-radius:14px;object-fit:cover;margin:0 auto 16px;border:2px solid rgba(255,255,255,0.2)"/>
+    <h2>Download Our Brochures</h2>
+    <p>Get detailed information about our programs, facilities, and admission process.</p>
+    <div class="brochure-grid">
+      <div class="brochure-card"><h4>BBA</h4><p>Business Administration Program Guide</p><button type="button" class="brochure-btn" disabled>Brochure Coming Soon</button></div>
+      <div class="brochure-card"><h4>BCom</h4><p>Commerce Program Guide</p><button type="button" class="brochure-btn" disabled>Brochure Coming Soon</button></div>
+      <div class="brochure-card"><h4>BCA</h4><p>Computer Applications Program Guide</p><button type="button" class="brochure-btn" disabled>Brochure Coming Soon</button></div>
+      <div class="brochure-card"><h4>BSc</h4><p>Science Program Guide</p><button type="button" class="brochure-btn" disabled>Brochure Coming Soon</button></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── CONTACT ── -->
+<section id="contact"><div class="container">
+  <div class="section-hd fade-up">
+    <span class="section-label">Get In Touch</span>
+    <h2 class="serif">We'd Love to <span class="gradient-green">Hear From You</span></h2>
+    <p>Questions about admissions, programs, or campus life? We're here to help.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="fade-left">
+      <div class="contact-info-grid">
+        <div class="contact-info-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#be123c,#dc2626);box-shadow:0 6px 16px rgba(220,38,38,0.35);margin-bottom:10px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div class="ci-label">Address</div>
+          <a href="https://maps.app.goo.gl/Rc553xb6hxkB6xbMA" target="_blank" class="ci-val">346, 12th Cross Rd, HSR Layout, Bengaluru 560102</a>
+        </div>
+        <div class="contact-info-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#15803d,#16a34a);box-shadow:0 6px 16px rgba(22,163,74,0.35);margin-bottom:10px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.0 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.28-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div class="ci-label">Phone</div>
+          <a href="tel:+918025702890" class="ci-val">+91 80 2570 2890</a>
+        </div>
+        <div class="contact-info-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#1d4ed8,#2563eb);box-shadow:0 6px 16px rgba(37,99,235,0.35);margin-bottom:10px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="ci-label">Email</div>
+          <a href="mailto:info@theoxfordscience.org" class="ci-val">info@theoxfordscience.org</a>
+        </div>
+        <div class="contact-info-card">
+          <div class="icon-box" style="background:linear-gradient(135deg,#6d28d9,#7c3aed);box-shadow:0 6px 16px rgba(124,58,237,0.35);margin-bottom:10px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="ci-label">Office Hours</div>
+          <div class="ci-val">Mon–Sat: 9:00 AM – 5:00 PM</div>
+        </div>
+      </div>
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.842!2d77.6382!3d12.9119!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1496ab22221b%3A0x11e90ebfe5cb4e49!2sThe%20Oxford%20College%20of%20Science!5e0!3m2!1sen!2sin!4v1680000000000" width="100%" height="220" style="border:0;display:block" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Oxford College Location"></iframe>
+        <div style="padding:12px 16px;display:flex;align-items:center;gap:8px">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="#dc2626"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+          <span style="font-size:12px;color:#6b7280;flex:1">346, 12th Cross Rd, HSR Layout, Bengaluru</span>
+          <a href="https://maps.app.goo.gl/Rc553xb6hxkB6xbMA" target="_blank" style="font-size:12px;font-weight:700;color:#15803d;white-space:nowrap">Open Maps →</a>
+        </div>
+      </div>
+    </div>
+    <div class="fade-right">
+      <div class="contact-form-card">
+        <h3>Send Enquiry</h3>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group"><label>Full Name</label><input class="form-input" type="text" required placeholder="Your full name"/></div>
+            <div class="form-group"><label>Email</label><input class="form-input" type="email" required placeholder="you@email.com"/></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Phone</label><input class="form-input" type="tel" placeholder="+91 XXXXX XXXXX"/></div>
+            <div class="form-group"><label>Program of Interest</label>
+              <select class="form-input"><option value="">Select a program</option><option>BBA</option><option>BCom</option><option>BCA</option><option>BSc</option><option>Other</option></select>
+            </div>
+          </div>
+          <div class="form-group"><label>Message</label><textarea class="form-input" rows="4" required placeholder="Ask us anything about admissions or campus life..."></textarea></div>
+          <button type="submit" class="btn-submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Message
+          </button>
+        </form>
+        <div id="contact-success" class="success-msg">
+          <div class="success-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h4>Message Sent!</h4>
+          <p>We'll get back to you within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-logo">
+          <img src="./images/college-logo.jpg" alt="Oxford"/>
+          <div><div class="brand-text-main">The Oxford College</div><div class="brand-text-sub">OF SCIENCE, ARTS, COMMERCE &amp; MANAGEMENT</div></div>
+        </div>
+        <p class="brand-desc">Empowering future leaders with world-class education, ethical values, and industry-ready skills since 1994.</p>
+        <div class="brand-addr">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="#22c55e" style="flex-shrink:0;margin-top:2px"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+          346, 12th Cross Rd, HSR Layout, Bengaluru, Karnataka 560102
+        </div>
+        <div class="social-row">
+          <span class="social-btn" aria-label="Facebook">f</span>
+          <span class="social-btn" aria-label="Instagram">in</span>
+          <span class="social-btn" aria-label="Twitter">𝕏</span>
+          <span class="social-btn" aria-label="LinkedIn">Li</span>
+          <span class="social-btn" aria-label="YouTube">▶</span>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#placement">Placement</a></li>
+          <li><a href="#alumni">Alumni</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#courses">BBA — Business Administration</a></li>
+          <li><a href="#courses">BCom — Commerce</a></li>
+          <li><a href="#courses">BCA — Computer Applications</a></li>
+          <li><a href="#courses">BSc — Science</a></li>
+        </ul>
+        <div style="margin-top:20px">
+          <h4>Quick Actions</h4>
+          <ul>
+            <li><a href="./admission.html">Apply Now</a></li>
+            <li><a href="./upload.html">Upload Documents</a></li>
+            <li><a href="tel:+918025702890">Call Admissions</a></li>
+            <li><a href="mailto:info@theoxfordscience.org">Send Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li>
+            <div class="footer-ci-icon" style="background:rgba(220,38,38,0.15)"><svg viewBox="0 0 24 24" fill="#dc2626" width="14" height="14"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div>
+            <div><div class="footer-ci-label">Address</div><div class="footer-ci-val">346, 12th Cross Rd, HSR Layout, Bengaluru 560102</div></div>
+          </li>
+          <li>
+            <div class="footer-ci-icon" style="background:rgba(22,163,74,0.15)"><svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" width="14" height="14"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.0 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.28-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div><div class="footer-ci-label">Phone</div><div class="footer-ci-val"><a href="tel:+918025702890">+91 80 2570 2890</a></div></div>
+          </li>
+          <li>
+            <div class="footer-ci-icon" style="background:rgba(37,99,235,0.15)"><svg viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" width="14" height="14"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="footer-ci-label">Email</div><div class="footer-ci-val"><a href="mailto:info@theoxfordscience.org">info@theoxfordscience.org</a></div></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 The Oxford College of Science, Arts, Commerce and Management. All rights reserved.</p>
+      <p>Designed with ❤ for students | <a href="#home">Back to Top ↑</a></p>
+    </div>
+  </div>
+</footer>
+
+
+<div class="floating-btns">
+  <a class="fab fab-wa" href="https://wa.me/918025702890?text=Hello!%20I%20am%20interested%20in%20getting%20admission%20information%20for%20The%20Oxford%20College%20of%20Science%2C%20Arts%2C%20Commerce%20and%20Management%2C%20Bengaluru.%20Please%20guide%20me." target="_blank" rel="noopener" title="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <a class="fab fab-ph" href="tel:+918025702890" title="Call Admissions">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.0 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.28-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+  </a>
+</div>
+<script src="./js/main.js"></script>
+</body></html>
